@@ -11,5 +11,7 @@ notes2.addEventListener("click",()=>{
 })
 
 
-
+document.addEventListener("contextmenu", function (e) {
+    e.preventDefault();
+});
 
