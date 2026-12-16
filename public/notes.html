@@ -52,7 +52,7 @@
                         transform="translate(24) rotate(90)" rx="1" height="18" width="18" y="3" x="3"
                         data-name="primary" id="primary-3"></rect>
                 </svg>PYQs</a>
-            <a href="#"><svg data-icon-name="caution-sign-circle" data-style="line" icon_origin_id="11396"
+            <a href="/about"><svg data-icon-name="caution-sign-circle" data-style="line" icon_origin_id="11396"
                     viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" id="caution-sign-circle" class="icon line"
                     width="48" height="48">
                     <line
@@ -64,7 +64,7 @@
                     </path>
                 </svg>About</a>
         </div>
-        <div class="search"><svg data-icon-name="search" data-style="line" icon_origin_id="20598" viewBox="0 0 24 24"
+        <div id="searchInput" class="search"><svg data-icon-name="search" data-style="line" icon_origin_id="20598" viewBox="0 0 24 24"
                 xmlns="http://www.w3.org/2000/svg" id="search" class="icon line" width="48" height="48">
                 <path
                     style="fill: none; stroke: rgb(0, 0, 0); stroke-linecap: round; stroke-linejoin: round; stroke-width: 1;"
@@ -81,67 +81,33 @@
 
         </div>
 
-        <div class="notes-content">
+        
 
-            <div>
-                <div class="custom-dropdown">
-                    <button class="dropdown-btn">
-                        <span>Select Class</span>
-                        <span class="selected">Class 9</span>
-                        <span class="arrow">⋁</span>
-                    </button>
-                    <div class="dropdown-options">
-                        <div class="option">Class 9</div>
-                        <div class="option">Class 10</div>
-                        <div class="option">Class 11</div>
-                        <div class="option">Class 12</div>
-                    </div>
-                </div>
+        <div id="presents" class="present">
+
+            <div id="card-notes" class="card">
+                <img src="img/c23ae85e-f886-4043-8718-dd8c40dc692d.png" alt="card">
+                <h3>History</h3>
+                <p>Explore all chapter of history</p>
+                <p>12 Chapters</p> <a href="/class9/subject/history/chapter1.pdf">View all</a>
             </div>
-            <div>
-                <div class="custom-dropdown">
-                    <button class="dropdown-btn">
-                        <span>Select Subject</span>
-                        <span class="selected">Hindi</span>
-                        <span class="arrow">⋁</span>
-                    </button>
-                    <div class="dropdown-options">
-                        <div class="option">Hindi</div>
-                        <div class="option">English</div>
-                        <div class="option">Class 11</div>
-                        <div class="option">Class 12</div>
-                    </div>
-                </div>
-
-
-
+            <div class="card">
+                <img src="img/c23ae85e-f886-4043-8718-dd8c40dc692d.png" alt="card">
+                <h3>History</h3>
+                <p>Explore all chapter of history</p>
+                <p>12 Chapters</p> <a href="#">View all</a>
             </div>
-            <div>
-                <div class="custom-dropdown">
-                    <button class="dropdown-btn">
-                        <span>Select Chapter</span>
-                        <span class="selected">Class 9</span>
-                        <span class="arrow">⋁</span>
-                    </button>
-                    <div class="dropdown-options">
-                        <div class="option">Chapter 1</div>
-                        <div class="option">Class 10</div>
-                        <div class="option">Class 11</div>
-                        <div class="option">Class 12</div>
-                    </div>
-                </div>
+            <div class="card">
+                <img src="img/c23ae85e-f886-4043-8718-dd8c40dc692d.png" alt="card">
+                <h3>History</h3>
+                <p>Explore all chapter of history</p>
+                <p>12 Chapters</p> <a href="#">View all</a>
             </div>
-            <button class="get-notes"><svg data-icon-name="search" data-style="line" icon_origin_id="20598"
-                    viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" id="search" class="icon line" width="48"
-                    height="48">
-                    <path
-                        style="fill: none; stroke: rgb(0, 0, 0); stroke-linecap: round; stroke-linejoin: round; stroke-width: 1;"
-                        d="M17,10a7,7,0,1,1-7-7A7,7,0,0,1,17,10Zm4,11-6-6" id="primary"></path>
-                </svg>Get Notes</button>
+
+            
         </div>
-
-        <div class="present"></div>
-    </section><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>
+    </section>
+    
 
     <footer><img class="footer-bg" src="img/img.png" alt="footer-bg">
         <div class="main">
@@ -320,7 +286,7 @@
                         </defs>
 
                         <path d="M9.00005 6C9.00005 6 15 10.4189 15 12C15 13.5812 9 18 9 18" />
-                    </svg><a href="#">About Us</a>
+                    </svg><a href="/about">About Us</a>
                 </div>
             </div>
             <div class="social-media">
@@ -415,7 +381,14 @@
 
     </footer>
 </body>
-<script src="index.js"></script>
-<script src="index2.js"></script>
+<!-- <script>
+
+    document.addEventListener("contextmenu", function (e) {
+        e.preventDefault();
+    });
+</script> -->
+<script src="js/index.js"></script>
+<script src="js/notes.js"></script>
+<script src="js/index2.js"></script>
 
 </html>
