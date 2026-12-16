@@ -4,6 +4,7 @@ const aboutus = document.getElementById("aboutus");
 
 notes.addEventListener("click",()=>{
     window.location.href = "/notes"
+    alert("Uploading Soon - Stay connacted")
 
 })
 
