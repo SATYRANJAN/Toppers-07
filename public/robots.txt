@@ -1,0 +1,5 @@
+
+User-agent: *
+Allow: /
+
+Sitemap: https://toppers-07-1.onrender.com/sitemap.xml
